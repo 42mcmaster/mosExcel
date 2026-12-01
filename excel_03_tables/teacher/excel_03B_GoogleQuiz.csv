@@ -1,6 +1,0 @@
-Question,Option A,Option B,Option C,Option D,Correct Answer,Points
-Which command keeps the data and colors but removes table behavior?,Delete Sheet,Convert to Range,Clear Contents,Undo Table,B,1
-After Convert to Range what STAYS on the worksheet?,The filter arrows,The Table Design tab,The colors as plain formatting,The auto-expand feature,C,1
-What replaces the filter arrow when a filter is active on a column?,A star icon,A lock icon,A funnel icon,A pencil icon,C,1
-Which ribbon path opens the multi-column Sort dialog?,Home then Sort,Insert then Sort,View then Sort,Data then Sort,D,1
-In a multi-column sort which level has priority?,The top level,The bottom level,The last added,None of them,A,1

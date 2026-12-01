@@ -1,8 +1,0 @@
-Question,Correct Answer,Incorrect Answer 1,Incorrect Answer 2,Incorrect Answer 3
-"=LEFT(""SE1-1042-JR"",3) returns what?",SE1,1042,JR,SE
-"=RIGHT(""SE1-1042-JR"",2) returns what?",JR,SE1,42,10
-"=MID(""SE1-1042-JR"",5,4) returns what?",1042,SE1-,042-,4-JR
-"=LEN(""Medina CCC"") returns what?",10,9,11,3
-"=UPPER(""ryan"") returns what?",RYAN,ryan,Ryan,rYAN
-"=CONCAT(""Ava"","" "",""Reyes"") returns what?",Ava Reyes,AvaReyes,Ava-Reyes,Reyes Ava
-Which function puts a delimiter between every joined piece automatically?,TEXTJOIN,CONCAT,LEFT,MID

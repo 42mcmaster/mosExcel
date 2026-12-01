@@ -1,8 +1,0 @@
-Question,Option A,Option B,Option C,Option D,Correct Answer,Points
-"=LEFT(""MCCC-2026"",4) returns what?",MCCC,2026,MCC,MCCC-,A,1
-"=RIGHT(""MCCC-2026"",4) returns what?",MCCC,2026,-202,C-20,B,1
-"=MID(""SE1-1042-JR"",5,4) returns what?",SE1-,-104,1042,042-,C,1
-"=LEN(""Medina CCC"") returns what?",8,9,11,10,D,1
-"=LOWER(""RYAN"") returns what?",ryan,RYAN,Ryan,rYAN,A,1
-"=CONCAT(""Ava"","" "",""Reyes"") returns what?",AvaReyes,Ava Reyes,Ava-Reyes,Reyes-Ava,B,1
-Which function automatically places a delimiter between joined items?,CONCAT,LEFT,TEXTJOIN,MID,C,1

@@ -1,0 +1,10 @@
+# Teacher-only files (answer keys, Gimkit and Google Quiz files)
+# Matches every folder named "teacher" at any depth, including the ones
+# inside _old/ and _ShareableVersions/
+teacher/
+
+# Mac system files
+.DS_Store
+
+# Zip copies
+*.zip
