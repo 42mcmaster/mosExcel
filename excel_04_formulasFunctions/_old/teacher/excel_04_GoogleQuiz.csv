@@ -1,0 +1,29 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer,Points
+Every Excel formula must start with which character?,=,+,@,&,A,1
+Which reference shifts both column and row when copied?,Absolute ($A$1),Relative (A1),Mixed ($A1),Structured,B,1
+Which reference is fully locked so it never moves when copied?,Relative (A1),Mixed (A$1),Absolute ($A$1),Named range,C,1
+What does the mixed reference A$1 lock?,The column,Nothing,Both parts,The row,D,1
+Which key toggles a reference between relative absolute and mixed?,F4,F2,F7,F12,A,1
+"=SUM(B2:B6) of 88, 95, 79, 100, 63 returns what?",85,425,100,326,B,1
+"=AVERAGE(B2:B6) of 88, 95, 79, 100, 63 returns what?",425,63,85,90,C,1
+"=MAX(B2:B6) of 88, 95, 79, 100, 63 returns what?",95,63,85,100,D,1
+"=MIN(B2:B6) of 88, 95, 79, 100, 63 returns what?",63,79,88,100,A,1
+Which function counts ONLY cells containing numbers?,COUNTA,COUNT,COUNTBLANK,SUM,B,1
+Which function counts cells that are not empty including text?,COUNT,COUNTBLANK,COUNTA,LEN,C,1
+Which function counts the empty cells in a range?,COUNT,COUNTA,SUM,COUNTBLANK,D,1
+What is the correct order of IF arguments?,"logical_test, value_if_true, value_if_false","value_if_true, value_if_false, logical_test","value_if_false, logical_test, value_if_true","logical_test, value_if_false, value_if_true",A,1
+"=IF(B2>=60,""Pass"",""Fail"") when B2 is 85 returns what?",Fail,Pass,60,TRUE,B,1
+In an IF formula text outputs must be enclosed in what?,Parentheses,Square brackets,Double quotes,Dollar signs,C,1
+Which symbol is the not-equal-to operator?,><,==,=!,<>,D,1
+Which function returns each value once and removes duplicates?,UNIQUE,SORT,COUNTA,TEXTJOIN,A,1
+"In =SORT(A2:B6,2,-1) the -1 means what?",Sort ascending,Sort descending,Sort by column 1,Ignore column 2,B,1
+"=SEQUENCE(5,1,10,5) produces which list?","1,2,3,4,5","5,10,15,20,25","10,15,20,25,30","10,20,30,40,50",C,1
+Which function returns a random whole number between a bottom and top?,SEQUENCE,UNIQUE,RANDOM,RANDBETWEEN,D,1
+"=LEFT(""MCCC-2026"",4) returns what?",MCCC,2026,MCC,MCCC-,A,1
+"=RIGHT(""MCCC-2026"",4) returns what?",MCCC,2026,-202,C-20,B,1
+"=MID(""SE1-1042-JR"",5,4) returns what?",SE1-,-104,1042,042-,C,1
+"=LEN(""Medina CCC"") returns what?",8,9,11,10,D,1
+"=LOWER(""RYAN"") returns what?",ryan,RYAN,Ryan,rYAN,A,1
+"=CONCAT(""Ava"","" "",""Reyes"") returns what?",AvaReyes,Ava Reyes,Ava-Reyes,Reyes-Ava,B,1
+Which function automatically places a delimiter between joined items?,CONCAT,LEFT,TEXTJOIN,MID,C,1
+Which is an example of a structured reference to a table column?,$A$1,MyRange,A2:A10,Table1[Sales],D,1

@@ -1,0 +1,29 @@
+Question,Correct Answer,Incorrect Answer 1,Incorrect Answer 2,Incorrect Answer 3
+Every Excel formula must begin with which character?,=,+,@,#
+Which reference type shifts when you copy it down a column?,Relative (A1),Absolute ($A$1),Mixed row ($A1),Named range
+Which reference type is fully locked and never moves when copied?,Absolute ($A$1),Relative (A1),Mixed (A$1),Structured
+What does $A1 lock?,The column only,The row only,Both column and row,Nothing
+Which key cycles a reference through relative absolute and mixed?,F4,F2,F9,F1
+"=SUM(B2:B6) where cells are 88, 95, 79, 100, 63 returns what?",425,85,100,5
+"=AVERAGE(B2:B6) of 88, 95, 79, 100, 63 returns what?",85,425,100,63
+"=MAX(B2:B6) of 88, 95, 79, 100, 63 returns what?",100,63,85,425
+"=MIN(B2:B6) of 88, 95, 79, 100, 63 returns what?",63,100,85,5
+Which function counts ONLY cells that contain numbers?,COUNT,COUNTA,COUNTBLANK,SUM
+Which function counts every cell that is not empty including text?,COUNTA,COUNT,COUNTBLANK,LEN
+Which function counts the empty cells in a range?,COUNTBLANK,COUNT,COUNTA,IF
+What is the correct syntax for IF?,"=IF(logical_test, value_if_true, value_if_false)","=IF(value_if_true, logical_test, value_if_false)","=IF(true, false, test)","=IF(test; true; false)"
+"=IF(B2>=60,""Pass"",""Fail"") when B2 is 52 returns what?",Fail,Pass,60,TRUE
+In an IF formula text results must be wrapped in what?,Double quotes,Parentheses,Brackets,Dollar signs
+Which operator means not equal to?,<>,><,!=,=/=
+Which function removes duplicates and returns each value once?,UNIQUE,SORT,COUNT,FILTER
+"In =SORT(A2:B6,2,-1) what does the -1 do?",Sorts descending,Sorts ascending,Picks column 1,Removes blanks
+"=SEQUENCE(5,1,10,5) starts at 10 and does what?",Steps up by 5,Steps up by 1,Steps down by 5,Stops at 5
+Which function returns a random whole number between two values?,RANDBETWEEN,SEQUENCE,RANDOM,UNIQUE
+"=LEFT(""SE1-1042-JR"",3) returns what?",SE1,1042,JR,SE
+"=RIGHT(""SE1-1042-JR"",2) returns what?",JR,SE1,42,10
+"=MID(""SE1-1042-JR"",5,4) returns what?",1042,SE1-,042-,4-JR
+"=LEN(""Medina CCC"") returns what?",10,9,11,3
+"=UPPER(""ryan"") returns what?",RYAN,ryan,Ryan,rYAN
+"=CONCAT(""Ava"","" "",""Reyes"") returns what?",Ava Reyes,AvaReyes,Ava-Reyes,Reyes Ava
+"Which function puts a delimiter between every joined piece automatically?",TEXTJOIN,CONCAT,LEFT,MID
+What reference style is Table1[Sales] an example of?,Structured reference,Absolute reference,Named range,Relative reference

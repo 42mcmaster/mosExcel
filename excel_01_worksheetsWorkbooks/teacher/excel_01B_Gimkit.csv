@@ -1,0 +1,9 @@
+Question,Correct Answer,Incorrect Answer 1,Incorrect Answer 2,Incorrect Answer 3
+Which tab has Orientation and Margins?,Page Layout,Home,Data,Review
+What does ##### mean in a cell?,The column is too narrow for the number,The formula is broken,The cell is protected,The sheet is frozen
+Which path adjusts exact column width?,Home > Format > Column Width,Data > Sort,Insert > Table,View > Zoom
+Where do headers and footers appear?,In Page Layout view and on printouts,Only in Normal view,Only in the formula bar,Only in cell A1
+Which field code inserts the sheet name in a footer?,&[Tab],&[Page],&[Date],&[File]
+Which menu sets the print area?,Page Layout > Print Area,File > Options,Insert > Links,Review > Protect
+What shortcut opens the Print backstage?,Ctrl + P,Ctrl + F,Ctrl + K,Ctrl + D
+Saving as CSV keeps...,Only the active sheet with no formatting,All sheets and formatting,All formulas,Comments and notes

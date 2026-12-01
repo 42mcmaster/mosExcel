@@ -1,0 +1,12 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer,Points
+Which function counts ONLY cells containing numbers?,COUNTA,COUNT,COUNTBLANK,SUM,B,1
+Which function counts cells that are not empty including text?,COUNT,COUNTBLANK,COUNTA,LEN,C,1
+Which function counts the empty cells in a range?,COUNT,COUNTA,SUM,COUNTBLANK,D,1
+What is the correct order of IF arguments?,"logical_test, value_if_true, value_if_false","value_if_true, value_if_false, logical_test","value_if_false, logical_test, value_if_true","logical_test, value_if_false, value_if_true",A,1
+"=IF(B2>=60,""Pass"",""Fail"") when B2 is 85 returns what?",Fail,Pass,60,TRUE,B,1
+In an IF formula text outputs must be enclosed in what?,Parentheses,Square brackets,Double quotes,Dollar signs,C,1
+Which symbol is the not-equal-to operator?,><,==,=!,<>,D,1
+Which function returns each value once and removes duplicates?,UNIQUE,SORT,COUNTA,TEXTJOIN,A,1
+"In =SORT(A2:B6,2,-1) the -1 means what?",Sort ascending,Sort descending,Sort by column 1,Ignore column 2,B,1
+"=SEQUENCE(5,1,10,5) produces which list?","1,2,3,4,5","5,10,15,20,25","10,15,20,25,30","10,20,30,40,50",C,1
+Which function returns a random whole number between a bottom and top?,SEQUENCE,UNIQUE,RANDOM,RANDBETWEEN,D,1

@@ -1,0 +1,26 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer,Points
+Which ribbon tab has the "From Text/CSV" import button?,Home,Data,Insert,View,B,1
+What is a delimiter?,A print margin,A chart type,The character that separates columns,A cell style,C,1
+Which delimiter does a .csv file normally use?,Comma,Semicolon,Space,Tab,A,1
+Which feature imports a table from a web page?,From File,From PDF,From Table,From Web,D,1
+What keyboard shortcut opens Find?,Ctrl + F,Ctrl + G,Ctrl + K,Ctrl + P,A,1
+What shortcut opens the Go To dialog?,Ctrl + F,Ctrl + G,Ctrl + H,Ctrl + N,B,1
+Where do you type a cell address to jump to it?,The status bar,A sheet tab,The Name Box,The title bar,C,1
+What shortcut inserts a hyperlink?,Ctrl + B,Ctrl + H,Ctrl + L,Ctrl + K,D,1
+How do you remove a hyperlink but keep the text?,Right-click then Remove Hyperlink,Press Delete,Protect the sheet,Change the font,A,1
+Which tab has Orientation and Margins?,Home,Page Layout,Data,Review,B,1
+What does ##### in a cell mean?,The sheet is frozen,The column is too narrow for the number,The cell is locked,The formula failed,B,1
+Which path sets an exact column width?,Data > Sort,Insert > Table,Home > Format > Column Width,View > Zoom,C,1
+Where do headers and footers appear?,Only in the formula bar,Only in cell A1,Only in Normal view,In Page Layout view and on printouts,D,1
+Which field code inserts the page number in a footer?,&[Page],&[Tab],&[Date],&[File],A,1
+Which tab has the Freeze Panes button?,Home,Insert,View,Formulas,C,1
+Freeze Panes locks everything...,Only row 1,Above and left of the selected cell,Only column A,Below the cell,B,1
+What shortcut toggles Show Formulas?,Ctrl + S,Ctrl + Z,Ctrl + grave accent,Ctrl + Y,C,1
+Where do you edit the workbook Title property?,Home > Styles,File > Info > Properties,Data > Filter,View > Macros,B,1
+Which menu sets the print area?,Insert > Links,Review > Protect,File > Options,Page Layout > Print Area,D,1
+Saving as CSV keeps...,All sheets and formatting,Only the active sheet with no formatting,All comments,All formulas,B,1
+Which tool finds hidden data before sharing?,Format Painter,Name Manager,Document Inspector,Freeze Panes,C,1
+How is a Comment different from a Note?,They are identical,A comment can be replied to and resolved,A note can be resolved,A comment cannot be deleted,B,1
+What must happen for locked cells to actually lock?,Save as PDF,Freeze the row,Set a print area,Protect the sheet,D,1
+Protect Workbook mainly protects the...,Structure such as adding or deleting sheets,Cell colors,Header text,Print area,A,1
+Which tab holds New Comment and Protect Sheet?,Data,Review,View,Insert,B,1

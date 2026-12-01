@@ -1,0 +1,10 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer,Points
+"Which ribbon tab has the ""From Text/CSV"" import button?",Home,Data,Insert,View,B,1
+What is a delimiter?,A print margin,A chart type,The character that separates columns,A cell style,C,1
+Which delimiter does a .csv file normally use?,Comma,Semicolon,Space,Tab,A,1
+Which feature imports a table from a web page?,From File,From PDF,From Table,From Web,D,1
+What keyboard shortcut opens Find?,Ctrl + F,Ctrl + G,Ctrl + K,Ctrl + P,A,1
+What shortcut opens the Go To dialog?,Ctrl + F,Ctrl + G,Ctrl + H,Ctrl + N,B,1
+Where do you type a cell address to jump to it?,The status bar,A sheet tab,The Name Box,The title bar,C,1
+What shortcut inserts a hyperlink?,Ctrl + B,Ctrl + H,Ctrl + L,Ctrl + K,D,1
+How do you remove a hyperlink but keep the text?,Right-click then Remove Hyperlink,Press Delete,Protect the sheet,Change the font,A,1

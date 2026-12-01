@@ -1,0 +1,10 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer,Points
+Which tab has the Freeze Panes button?,Home,Insert,View,Formulas,C,1
+Freeze Panes locks everything...,Only row 1,Above and left of the selected cell,Only column A,Below the cell,B,1
+What shortcut toggles Show Formulas?,Ctrl + S,Ctrl + Z,Ctrl + grave accent,Ctrl + Y,C,1
+Where do you edit the workbook Title property?,Home > Styles,File > Info > Properties,Data > Filter,View > Macros,B,1
+Which tool finds hidden data before sharing?,Format Painter,Name Manager,Document Inspector,Freeze Panes,C,1
+How is a Comment different from a Note?,They are identical,A comment can be replied to and resolved,A note can be resolved,A comment cannot be deleted,B,1
+What must happen for locked cells to actually lock?,Save as PDF,Freeze the row,Set a print area,Protect the sheet,D,1
+Protect Workbook mainly protects the...,Structure such as adding or deleting sheets,Cell colors,Header text,Print area,A,1
+Which tab holds New Comment and Protect Sheet?,Data,Review,View,Insert,B,1

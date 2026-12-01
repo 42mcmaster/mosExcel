@@ -1,0 +1,7 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer,Points
+Which is a valid named range name?,Tax Rate,TaxRate,A1,3Sales,B,1
+Which shortcut opens the Name Manager?,Ctrl+N,F5,Ctrl+F3,Ctrl+M,C,1
+What is a Sparkline?,A conditional formatting rule,A named range,A full-size chart on its own sheet,A tiny chart inside a single cell,D,1
+Which conditional formatting shows an in-cell bar sized to the value?,Data Bars,Color Scales,Icon Sets,Highlight Rules,A,1
+Which conditional formatting shades cells like a heat map?,Data Bars,Color Scales,Icon Sets,Sparklines,B,1
+How do you remove conditional formatting from a selection?,Press Delete,Clear Contents,Conditional Formatting > Clear Rules > Clear Rules from Selected Cells,Ungroup Sheets,C,1

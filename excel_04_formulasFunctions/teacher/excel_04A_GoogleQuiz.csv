@@ -1,0 +1,11 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer,Points
+Every Excel formula must start with which character?,=,+,@,&,A,1
+Which reference shifts both column and row when copied?,Absolute ($A$1),Relative (A1),Mixed ($A1),Structured,B,1
+Which reference is fully locked so it never moves when copied?,Relative (A1),Mixed (A$1),Absolute ($A$1),Named range,C,1
+What does the mixed reference A$1 lock?,The column,Nothing,Both parts,The row,D,1
+Which key toggles a reference between relative absolute and mixed?,F4,F2,F7,F12,A,1
+"=SUM(B2:B6) of 88, 95, 79, 100, 63 returns what?",85,425,100,326,B,1
+"=AVERAGE(B2:B6) of 88, 95, 79, 100, 63 returns what?",425,63,85,90,C,1
+"=MAX(B2:B6) of 88, 95, 79, 100, 63 returns what?",95,63,85,100,D,1
+"=MIN(B2:B6) of 88, 95, 79, 100, 63 returns what?",63,79,88,100,A,1
+Which is an example of a structured reference to a table column?,$A$1,MyRange,A2:A10,Table1[Sales],D,1

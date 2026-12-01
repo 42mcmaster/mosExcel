@@ -1,0 +1,25 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer,Points
+Which chart type is best for comparing values across categories?,Column,Line,Pie,Scatter,A,1
+Which chart type best shows a trend over time?,Pie,Line,Bar,Doughnut,B,1
+Which chart type shows parts of one whole that add to 100%?,Column,Scatter,Pie,Line,C,1
+Which ribbon tab is used to insert a new chart?,Home,View,Data,Insert,D,1
+Which two contextual tabs appear when a chart is selected?,Chart Design and Format,Insert and Design,Home and View,Data and Review,A,1
+What does the Switch Row/Column button do?,Deletes the chart,Flips category and series roles,Sorts the data,Recolors the chart,B,1
+Which command moves a chart onto its own chart sheet?,Quick Layout,Change Chart Type,Move Chart,Select Data,C,1
+What keyboard shortcut instantly creates a chart sheet from selected data?,Ctrl+C,Alt+Enter,Ctrl+P,F11,D,1
+Which command adds another data series to an existing chart?,Select Data,Quick Layout,Change Colors,Switch Row/Column,A,1
+What does a chart legend tell the reader?,The file name,Which color is which series,The print settings,The formula used,B,1
+Which chart element prints the exact value on each bar?,Legend,Gridlines,Data Labels,Axis Title,C,1
+Where do you add alt text to a chart?,Home then Styles,Insert then Text,Data then Outline,Format tab then Alt Text,D,1
+Why is alt text added to a chart?,So screen readers can describe it,To sort the data faster,To shrink the file,To lock the cells,A,1
+What should you avoid doing to a data chart's alt text?,Describing the trend,Marking it as decorative,Keeping it short,Naming the chart type,B,1
+Quick Layout changes what about a chart?,The cell values,The sheet name,Which elements appear and where,The file format,C,1
+Chart Styles mainly change what?,The underlying data,The row heights,The sheet order,The colors and visual look,D,1
+Which chart type handles long text category labels best?,Bar,Column,Pie,Area,A,1
+When creating a chart you should select the numbers plus what?,Only row 1,The headers,The whole workbook,Nothing else,B,1
+What happens if you build a chart without selecting headers?,A pie appears,An error shows,Series get generic names like Series1,The chart is blank,C,1
+Which floating button beside a chart adds or removes titles and labels?,The filter button,The paintbrush button,The Insert button,The plus Chart Elements button,D,1
+To display percentages on a pie chart you format which element?,Data Labels,Legend,Gridlines,Chart Title,A,1
+What is a chart sheet?,A printed image,A tab that contains only a chart,A hidden macro,A saved template,B,1
+Which element can you usually remove from a single-series chart?,Axis,Chart Title,Legend,Data Labels,C,1
+Which path adds a chart title using the ribbon?,Insert then Symbol,Home then Cells,Data then Sort,Add Chart Element then Chart Title,D,1

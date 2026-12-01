@@ -1,0 +1,7 @@
+Question,Correct Answer,Incorrect Answer 1,Incorrect Answer 2,Incorrect Answer 3
+What is a named range?,A friendly name assigned to a cell or range,A formula that names cells,A chart placed in a cell,A locked cell
+Which is a valid named range name?,TaxRate,Tax Rate,A1,2Sales
+Which shortcut opens the Name Manager?,Ctrl+F3,Ctrl+N,Ctrl+M,F5
+Which conditional formatting shows an in-cell bar sized to the value?,Data Bars,Color Scales,Icon Sets,Sparklines
+Which conditional formatting shades cells like a heat map?,Color Scales,Data Bars,Icon Sets,Highlight Cells Rules
+How do you remove all conditional formatting from a selection?,Conditional Formatting > Clear Rules > Clear Rules from Selected Cells,Press Delete,Clear Contents,Ungroup Sheets
