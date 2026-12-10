@@ -42,7 +42,7 @@ Complete every task in order. The order matters — once the workbook is protect
 4. In cell **A11** type `Team Total`. In cell **D11** enter the formula `=SUM(D2:D9)`. Turn on **Show Formulas** to check it, then turn it **off** so the result shows.
 5. Set the workbook **Title** property to `Team Roster` and add the **Tag** `athletics`.
 6. Add a **comment** to cell **B4** that says `Confirm position.`
-7. Add a **note** (not a comment) to cell **C5** that says `Check jersey number.`
+7. Add a **comment** to cell **C5** that says `Check jersey number.`
 8. Run the **Document Inspector**. On the `Notes` sheet, in cell **A1**, type one thing the Inspector found.
 9. Switch the `Roster` sheet to **Page Break Preview** and leave it in that view.
 10. **Protect** the `Roster` worksheet (leave the password blank).
@@ -59,7 +59,7 @@ Complete every task in order. The order matters — once the workbook is protect
 - [ ] `Team Total` in A11 and `=SUM(D2:D9)` in D11, showing the result
 - [ ] Title = `Team Roster`; Tag = `athletics`
 - [ ] Comment on B4: `Confirm position.`
-- [ ] Note on C5: `Check jersey number.`
+- [ ] Comment on C5: `Check jersey number.`
 - [ ] One Document Inspector finding typed in `Notes` cell A1
 - [ ] `Roster` left in Page Break Preview
 - [ ] `Roster` sheet protected
